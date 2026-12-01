@@ -226,32 +226,130 @@ footer.ft{background:var(--soft);color:#2F2F2F;padding:4rem 0 0;overflow:visible
 .stop.on .dot{background:#FAF9F6;border-color:#B69A70;box-shadow:0 0 0 9px rgba(182,154,112,.25)}
 .stop.on .dot svg{stroke:#1B5E3B}
 .stop h3{color:#FAF9F6;font-size:1.15rem}.stop p{color:#DDEBD7;opacity:.82}
+
+/* v3.2: client amendments */
+.menu a{color:var(--ink)!important;text-decoration:none!important}.menu a:hover{background:var(--soft);color:#1B5E3B!important}
+.hero{background:#fff!important;padding:2rem 0 3rem}
+.hero h1{color:#111;font-weight:800;letter-spacing:-.045em}
+.hero .lead{color:#111;font-weight:500}
+.hero .btn{background:#111}.hero .btn:hover{background:#1B5E3B}
+.prod{animation:settle2 1.2s .4s cubic-bezier(.2,.9,.3,1) both,bob 6s 1.6s ease-in-out infinite alternate}
+.strip{background:none;border-radius:0;border-block:3px solid #111;padding:1.1rem 0;color:#111}
+.strip div{border-left:3px solid #111;color:#111}.strip div:first-child{border:0}.strip svg{stroke:#111}
+.col{border:3px solid #111;background:#fff;gap:0;color:#111}
+.col>div:first-child{padding:2.2rem;border-right:3px solid #111;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.col h2{color:#111;font-size:clamp(2.2rem,4vw,3.4rem)}.col .mute{color:#444}
+.col .ghostb{border:3px solid #111;color:#111}.col .ghostb:hover{background:#111;color:#fff}
+.cats{gap:0}.cat{border-radius:0;background:#fff;color:#111;font-weight:800;font-family:"Bricolage Grotesque",sans-serif}.cat+.cat{border-left:3px solid #111}
+.cat:hover{transform:none;box-shadow:none;background:#F1F5EC}.cat::after{background:linear-gradient(transparent,#fff)}
+@media(max-width:900px){.col>div:first-child{border-right:0;border-bottom:3px solid #111}.cat:nth-child(3){border-left:0}.cat:nth-child(n+3){border-top:3px solid #111}}
+#shop h2{color:var(--ink)}
+.par{transition:left 1s cubic-bezier(.6,0,.3,1)}.fill{transition:width 1s cubic-bezier(.6,0,.3,1)}
+.stop.on .dot{animation:breathe 2.4s ease-in-out infinite}
+.stop.hit .dot{animation:hit .9s cubic-bezier(.3,1.4,.5,1)}
+.stop.hit .dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:3px solid #B69A70;animation:ring 1s ease-out forwards}
+.stop.on h3{color:#B69A70}
+@keyframes breathe{0%,100%{box-shadow:0 0 0 9px rgba(182,154,112,.25)}50%{box-shadow:0 0 0 16px rgba(182,154,112,.07)}}
+@keyframes hit{0%{transform:scale(1)}25%{transform:scale(1.3) rotate(-12deg)}45%{transform:scale(1.25) rotate(10deg)}65%{transform:scale(1.2) rotate(-7deg)}100%{transform:scale(1.15) rotate(-6deg)}}
+@keyframes ring{from{transform:scale(1);opacity:.95}to{transform:scale(2);opacity:0}}
+.rv h2{text-align:center;font-size:clamp(2.4rem,5vw,4rem);color:var(--ink)}
+.slides{display:grid;margin:2.5rem auto 1rem;max-width:44rem}
+.sl{grid-area:1/1;margin:0;text-align:center;opacity:0;translate:0 16px;transition:opacity .6s,translate .6s;pointer-events:none}.sl.on{opacity:1;translate:0 0;pointer-events:auto}
+.sl blockquote{margin:0;font:600 clamp(1.3rem,2.6vw,2rem)/1.35 "Bricolage Grotesque",sans-serif;font-style:italic;letter-spacing:-.01em}
+.sl figcaption{margin-top:1.4rem;display:grid;gap:.1rem}.sl figcaption span{color:var(--mute);font-size:.92rem}
+.cc{display:flex;gap:1rem;justify-content:center;align-items:center}
+.cc button{width:2.6rem;height:2.6rem;border-radius:50%;border:3px solid var(--ink);background:none;color:var(--ink);font-size:1.3rem;line-height:1;cursor:pointer;transition:all .2s}.cc button:hover{background:var(--ink);color:var(--bg)}
+#dots{display:flex;gap:.5rem}#dots i{width:.6rem;height:.6rem;border-radius:50%;background:var(--line);cursor:pointer;transition:all .3s}#dots i.on{background:var(--ink);width:1.6rem;border-radius:9px}
+.tp{margin:3rem auto 0;max-width:46rem;border:3px solid var(--ink);padding:1.4rem 1.6rem;display:flex;justify-content:space-between;align-items:center;gap:1.2rem;flex-wrap:wrap}
+.tpm{font:800 1.2rem "Bricolage Grotesque",sans-serif;color:#00B67A}
+#talk{background:#fff;color:#111;padding:clamp(4rem,8vw,6.5rem) 0 3rem}
+.lc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+.lc h2{color:#111;font-size:clamp(4rem,13vw,10.5rem);line-height:.86;letter-spacing:-.055em}
+.lc h2 span{display:block;opacity:0;translate:0 50px;transition:opacity .9s,translate .9s cubic-bezier(.2,.9,.3,1)}.lc h2 span+span{transition-delay:.15s}.lc.in h2 span{opacity:1;translate:0 0}
+.orb{position:relative;width:clamp(112px,15vw,172px);aspect-ratio:1;border-radius:50%;border:3px solid #111;background:#fff;color:#111;font:800 clamp(1rem,1.6vw,1.35rem)/1.15 "Bricolage Grotesque",sans-serif;display:grid;place-items:center;align-content:center;gap:.3rem;cursor:pointer;animation:bob 4s ease-in-out infinite alternate;transition:background .3s,color .3s,scale .4s cubic-bezier(.3,1.6,.5,1)}
+.orb::before{content:"";position:absolute;inset:-3px;border-radius:50%;border:3px solid #111;animation:ping 2.6s ease-out infinite}
+.orb svg{width:1.6rem;height:1.6rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.orb:hover{background:#111;color:#fff;scale:1.08}
+@keyframes ping{from{transform:scale(1);opacity:.6}to{transform:scale(1.6);opacity:0}}
+.cpath{position:relative;aspect-ratio:1000/300;margin-top:-1.5rem}
+.cpath svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cpath path{fill:none;stroke:#111;stroke-width:1.6;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.4s cubic-bezier(.4,.1,.2,1)}.lc.in .cpath path{stroke-dashoffset:0}
+.node{position:absolute;background:none;border:0;padding:0;text-align:left;color:#111;cursor:pointer;font:inherit}
+.node i{position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:#111;transition:scale .3s cubic-bezier(.3,1.8,.5,1)}
+.node i::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid #111;opacity:0;animation:ping 2.4s ease-out infinite;animation-delay:calc(var(--k)*.6s)}
+.node b{display:block;margin:.9rem 0 0 -4px;font:800 clamp(.95rem,1.5vw,1.2rem) "Bricolage Grotesque",sans-serif;white-space:nowrap}
+.node small{display:block;color:#6B7280;margin-left:-4px;font-size:clamp(.78rem,1.1vw,.95rem);white-space:nowrap}
+.node:hover i{scale:1.7}.node:hover b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.cinfo{border-top:3px solid #111;margin-top:1.5rem;padding-top:1.2rem;display:flex;gap:2rem;flex-wrap:wrap;font-weight:500}
+.cinfo a,.cinfo span{display:flex;gap:.6rem;align-items:center;text-decoration:none;color:#111}.cinfo svg{width:1.3rem;height:1.3rem;fill:none;stroke:#111;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cinfo a:hover{text-decoration:underline}
+dialog.cd{border:3px solid #111;border-radius:20px;background:#fff;color:#111;padding:2rem;width:min(520px,calc(100% - 2rem))}
+.cd h3{font:800 2rem "Bricolage Grotesque",sans-serif;margin-bottom:1.2rem}.cd .cx{position:absolute;top:.6rem;right:1rem;color:#111}
+.cd input,.cd select,.cd textarea{border:2px solid #111;color:#111}.cd .btn{background:#111}.cd .btn:hover{background:#1B5E3B}
+.cd .done{color:#111;border-color:#B69A70}
+#talk .lc h2{color:#111}
+/* v3.3: strip colour, bordered cards, responsive logos */
+section:has(>.wrap>.strip){background:#fff;padding:1rem 0 2.5rem!important}
+section:has(>.wrap.col){background:#fff;padding:2.5rem 0 4rem!important}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;border:0;padding:0;background:none}
+.strip div{position:relative;overflow:hidden;display:flex;align-items:center;gap:.9rem;padding:1rem 1.1rem!important;border:3px solid #111!important;border-radius:12px;box-shadow:4px 4px 0 #111;background:#DDEBD7;color:#111;font:700 1rem/1.2 "Bricolage Grotesque",sans-serif;transition:transform .35s cubic-bezier(.3,1.6,.5,1),box-shadow .35s}
+.strip div:nth-child(2){background:#EEE2C6}.strip div:nth-child(3){background:#C5D8BA}.strip div:nth-child(4){background:#E6D4AE}
+.strip svg{width:3.2rem;height:3.2rem;padding:.6rem;background:#fff;border:3px solid #111;border-radius:50%;stroke:#111;stroke-width:1.8;flex:none;animation:bob 3.2s ease-in-out infinite alternate;transition:transform .5s cubic-bezier(.3,1.8,.5,1)}
+.strip div:nth-child(2) svg{animation-delay:-.8s}.strip div:nth-child(3) svg{animation-delay:-1.6s}.strip div:nth-child(4) svg{animation-delay:-2.4s}
+.strip div::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.65) 50%,transparent 60%);translate:-130% 0;transition:translate .9s}
+.strip div:hover{transform:translate(-2px,-5px) rotate(-1deg);box-shadow:7px 10px 0 #111}.strip div:hover::after{translate:130% 0}.strip div:hover svg{transform:rotate(-16deg) scale(1.15)}
+@media(max-width:860px){.strip{grid-template-columns:1fr 1fr}}@media(max-width:520px){.strip{grid-template-columns:1fr}}
+.col{border:0;gap:2rem;padding:0;background:none}
+.col>div:first-child{border:0!important;padding:0}
+.cats{gap:1.2rem}
+.cat{border:3px solid #111!important;border-radius:12px;box-shadow:5px 5px 0 #111;background:#fff}
+.cat:hover{transform:translate(-3px,-6px);box-shadow:9px 12px 0 #111;background:#fff}
+.cat span{text-shadow:none}
+.p{background:#fff;color:#111;border:3px solid #111;border-radius:12px;padding:0 0 1rem;box-shadow:5px 5px 0 #111;overflow:hidden}
+.p:hover{transform:translate(-3px,-6px);box-shadow:9px 12px 0 #111}
+.tile,.p:hover .tile{border-radius:0;border-bottom:3px solid #111}
+.p h3{margin-top:.9rem;color:#111}.p h3,.p small,.p .row{padding:0 1rem}.p small{color:#555}
+.p .row b{color:#111}.p .row s{color:#777}.p .add{border:2px solid #111}
+.off{border:2px solid #111}
+.logo img{height:auto;width:clamp(170px,30vw,300px)}
+.flogo{width:min(100%,320px);height:auto;max-width:100%}
+@media(max-width:760px){.fg>div:first-child{grid-column:1/-1}}
+/* v3.4: palette colours for strip, border only on collection, shop cards restored */
+.strip div{border:0!important;box-shadow:none;border-radius:20px;padding:1.1rem 1.3rem!important}
+.strip div:nth-child(1),.strip div:nth-child(3){background:#1B5E3B;color:#FAF9F6}
+.strip div:nth-child(2),.strip div:nth-child(4){background:#DDEBD7;color:#1B5E3B}
+.strip svg{border:0;background:#DDEBD7;stroke:#1B5E3B}
+.strip div:nth-child(even) svg{background:#1B5E3B;stroke:#FAF9F6}
+.strip div::before{content:"";position:absolute;left:1.3rem;right:1.3rem;bottom:0;height:4px;background:#B69A70;border-radius:4px 4px 0 0;scale:0 1;transform-origin:left;transition:scale .5s}
+.strip div:hover::before{scale:1 1}
+.strip div::after{background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.28) 50%,transparent 60%)}
+.strip div:hover{transform:translateY(-6px);box-shadow:0 14px 28px rgba(27,94,59,.22)}
+.cat{box-shadow:none;border-radius:14px}
+.cat:hover{transform:translateY(-6px);box-shadow:0 14px 28px rgba(27,94,59,.16)}
+.p{background:var(--card);color:var(--ink);border:0;border-radius:22px;padding:.8rem .8rem 1.1rem;box-shadow:0 6px 24px rgba(27,94,59,.08);overflow:visible}
+.p:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(27,94,59,.15)}
+.tile,.p:hover .tile{border-radius:16px;border-bottom:0}
+.p h3{margin-top:1rem;color:inherit}.p h3,.p small,.p .row{padding:0 .4rem}.p small{color:var(--mute)}
+.p .row b{color:inherit}.p .row s{color:var(--mute)}.p .add{border:0}
+.off{border:0}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="logo" href="#top" aria-label="Jones Supplies home"><img data-img="LOGOT" alt="Jones Supplies"></a>
-<nav aria-label="Main"><a class="on" href="#top">Home</a><span class="dd"><a href="#shop" aria-haspopup="true">Products <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><span class="menu"><a href="#shop" data-cat="All">All products</a><a href="#shop" data-cat="Cleaning">Cleaning</a><a href="#shop" data-cat="Floors">Floors</a><a href="#shop" data-cat="Laundry">Laundry</a><a href="#shop" data-cat="Fragrance">Fragrance</a></span></span><a href="#about">About</a><a href="#talk">Contact</a></nav>
+<nav aria-label="Main"><a class="on" href="#top">Home</a><span class="dd"><a href="#shop" aria-haspopup="true">Products <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><span class="menu"><a href="#shop" data-cat="All">All products</a><a href="#shop" data-cat="Cleaning">Cleaning</a><a href="#shop" data-cat="Floors">Floors</a><a href="#shop" data-cat="Laundry">Laundry</a><a href="#shop" data-cat="Fragrance">Fragrance</a></span></span><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#talk">Contact</a></nav>
 <div class="tools"><input id="sq" class="sq" type="search" placeholder="Search products" aria-label="Search products"><button class="ic" id="sb" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></button>
 <button class="bag" id="open" aria-label="Open bag"><svg viewBox="0 0 24 24"><path d="M2 3h3l2.4 11h10.6l2-8H6.2"/><circle cx="9" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg><b id="count">0</b></button></div>
 </div></header>
 
 <main id="top">
-<section class="hero">
-<svg class="lf" style="right:-2%;top:-6%;width:15vw;max-width:230px;--r:22deg" viewBox="0 0 60 90" aria-hidden="true"><path d="M30 2C52 22 58 50 30 88 2 50 8 22 30 2Z"/></svg>
-<svg class="lf" style="left:-2%;top:48%;width:9vw;max-width:130px;--r:-28deg;opacity:.28" viewBox="0 0 60 90" aria-hidden="true"><path d="M30 2C52 22 58 50 30 88 2 50 8 22 30 2Z"/></svg>
-<div class="wrap">
+<section class="hero"><div class="wrap">
 <div>
 <h1 id="h1">Eco-Friendly Cleaning Products</h1>
 <p class="lead">Plant-based. Sustainable. Effective.</p>
 <div class="cta"><a class="btn" href="#shop">Shop Now <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-<div class="trio"><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-9 5-14 14-14 0 9-5 14-14 14zM5 19c3-5 6-8 10-10"/></svg>Plant<br>Based</div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0113-6l2 2M20 12a8 8 0 01-13 6l-2-2M19 3v5h-5M5 21v-5h5"/></svg>Refill &amp;<br>Reuse</div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></svg>Safe for<br>Home</div></div>
 </div>
-<div class="stage" id="stage">
-<span class="glow"></span><img class="prod" data-img="HERO" alt="Jones Supplies all-purpose cleaner, eco refill pack, brush and cloth">
-<canvas class="fog" id="fog" aria-hidden="true"></canvas>
-<span class="hint" id="hint">Wipe the glass</span>
-</div>
+<div class="stage"><img class="prod" data-img="HERO" alt="Jones Supplies all-purpose cleaner, eco refill pack, brush and cloth"></div>
 </div></section>
 <section style="padding:.5rem 0 1rem"><div class="wrap"><div class="strip"><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-9 5-14 14-14 0 9-5 14-14 14zM5 19c3-5 6-8 10-10"/></svg>Plant-Based<br>Formulas</div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8"/><circle cx="6.5" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg>Nationwide UK<br>Delivery</div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3zM8.5 12l2.5 2.5L16 9.5"/></svg>Trusted Quality<br>Products</div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4V7zM3 7l9 4 9-4M12 11v10"/></svg>Bulk Options<br>for Businesses</div></div></div></section>
 <section style="padding:3rem 0"><div class="wrap col">
@@ -285,27 +383,30 @@ footer.ft{background:var(--soft);color:#2F2F2F;padding:4rem 0 0;overflow:visible
 <div class="stop" style="--c:var(--sky)"><div class="dot"><svg viewBox="0 0 48 48"><path d="M6 22L24 7l18 15M10 19v21h28V19M20 40V28h8v12"/><circle class="ac" cx="37" cy="11" r="2.6"/></svg></div><h3>It arrives</h3><p>On your doorstep, ready for the first spray.</p></div>
 </div></div></section>
 
-<section id="talk"><div class="wrap">
-<div class="talk">
-<div><h2>Shops, salons and offices: let’s talk bulk.</h2><p class="mute" style="margin-top:1.2rem;max-width:26rem">Wholesale, gifting or a question about a scent. Our London desk replies within a working day.</p>
-<address><b>10 Broadwick Street</b><span>Soho, London W1F 0DF</span><span>hello@jonessupplies.co.uk</span></address></div>
-<form class="lead-form" aria-label="Contact us">
+<section id="reviews" style="padding:5rem 0"><div class="wrap rv">
+<h2>What people say</h2>
+<div class="car" aria-roledescription="carousel" aria-label="Customer reviews"><div class="slides" id="slides" aria-live="polite"></div>
+<div class="cc"><button id="pv" aria-label="Previous review">‹</button><span id="dots"></span><button id="nx" aria-label="Next review">›</button></div></div>
+<div class="tp"><div><span class="tpm">★ Trustpilot</span><p class="mute">Shopped with us? Tell others how it went.</p></div><a class="btn" href="https://www.trustpilot.com/evaluate/jones-supplies.co.uk" target="_blank" rel="noopener">Leave a review <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div></section>
+<section id="talk"><div class="wrap lc" id="lc">
+<div class="lc-top"><h2><span>Let’s</span><span>Connect.</span></h2><button class="orb" id="orb" aria-label="Get in touch">Get in<br>Touch<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+<div class="cpath" id="cpath"><svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><path id="cp2" pathLength="1" d="M0 300C120 215 200 185 310 172S520 150 650 110 860 62 905 50"/></svg>
+<button class="node" data-t="Enquiry" style="--k:0"><i></i><b>Enquiries</b><small>Ask a question</small></button>
+<button class="node" data-t="Bulk order" style="--k:1"><i></i><b>Bulk Orders</b><small>Stock up and save</small></button>
+<button class="node" data-t="Bespoke set-up" style="--k:2"><i></i><b>Bespoke Setups</b><small>Tailored to your business</small></button></div>
+<div class="cinfo"><a href="mailto:hello@jones-supplies.co.uk"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>hello@jones-supplies.co.uk</a><span><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>10 Broadwick Street, Soho, London, W1F 0DF</span></div>
+</div></section>
+<dialog id="cd" class="cd" aria-label="Get in touch"><button class="x cx" aria-label="Close">×</button><h3>Get in touch</h3>
+<form class="lead-form"><label>I’m getting in touch about<select><option>Enquiry</option><option>Bulk order</option><option>Bespoke set-up</option><option>Something else</option></select></label>
 <div class="f2"><label>Name<input name="n" required autocomplete="name"></label><label>Email<input type="email" required autocomplete="email"></label></div>
-<label>Subject<select><option>General question</option><option>Wholesale and business</option><option>Bespoke set-up</option></select></label>
-<label>Message<textarea rows="4" required></textarea></label>
-<div><button class="btn" type="submit">Send message</button></div>
-</form></div>
-<div class="rev">
-<blockquote>“The bathroom spray cut through limescale in one go, and the whole flat smells like a spring morning.”<cite>Eleanor R., Westminster</cite></blockquote>
-<blockquote>“Ordered Monday, on the doorstep Wednesday.”<cite>Sam T., Shoreditch</cite></blockquote>
-<blockquote>“The fabric conditioners are my guilty pleasure.”<cite>Priya K., Leeds</cite></blockquote>
-</div></div></section>
+<label>Message<textarea rows="4" required></textarea></label><div><button class="btn" type="submit">Send message</button></div></form></dialog>
 </main>
 
 <footer class="ft"><div class="wrap fg">
 <div><img class="flogo" data-img="LOGOT" alt="Jones Supplies"><p class="tagl">Cleaner Home. Greener Tomorrow.</p><p class="mute" style="margin-top:.8rem;max-width:20rem">10 Broadwick Street, Soho, London W1F 0DF</p></div>
 <div><h3>Shop</h3><a href="#shop" data-cat="Cleaning">Cleaning</a><a href="#shop" data-cat="Floors">Floors</a><a href="#shop" data-cat="Laundry">Laundry</a><a href="#shop" data-cat="Fragrance">Fragrance</a></div>
-<div><h3>Company</h3><a href="#about">About</a><a href="#route">Delivery</a><a href="#talk">Contact</a></div>
+<div><h3>Company</h3><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#route">Delivery</a><a href="#talk">Contact</a></div>
 <div><h3>Legal</h3><a href="#legal">Privacy policy</a><a href="#legal">Terms of use</a><a href="#legal">Cookie policy</a><a href="#legal">Complaints</a></div>
 </div><div class="fb" id="legal"><div class="wrap"><span>© 2026 Jones Supplies. Registered in the United Kingdom. Policy pages and company number to be added before launch.</span><span>Made by Cssential Team</span></div></div></footer>
 
@@ -370,34 +471,39 @@ render();
 // route: parcel follows scroll
 const R=$('#route'),stops=[...document.querySelectorAll('.stop')],mob=matchMedia('(max-width:760px)');
 function upd(){const r=R.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.85-r.top-120)/(r.height*.6)));$('#routeEl').style.setProperty('--p',p);stops.forEach((s,i)=>s.classList.toggle('on',mob.matches?s.getBoundingClientRect().top<innerHeight*.8:p>=i/3-.02))}
-let tk;addEventListener('scroll',()=>{if(!tk){tk=1;requestAnimationFrame(()=>{upd();tk=0})}},{passive:true});upd();
+
 // forms
 document.querySelectorAll('.lead-form').forEach(f=>f.onsubmit=e=>{e.preventDefault();f.innerHTML=`<p class="done">Thanks${f.n&&f.n.value?', '+f.n.value:''}. We’ll reply within one working day.</p>`});
-// bubbles + fog
-const st=$('#stage');
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
-for(let i=0;i<7;i++){const b=document.createElement('i'),s=14+Math.random()*30;b.className='bub';b.style.cssText=`width:${s}px;height:${s}px;left:${8+Math.random()*84}%;--s:${(Math.random()-.5)*60}px;animation-duration:${6+Math.random()*6}s;animation-delay:${Math.random()*6}s`;st.append(b)}
-const c=$('#fog'),x=c.getContext('2d'),dpr=Math.min(devicePixelRatio||1,1.5);
-c.width=c.clientWidth*dpr;c.height=c.clientHeight*dpr;const W=c.width,H=c.height;
-const g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,'rgba(244,247,240,.97)');g.addColorStop(1,'rgba(221,235,215,.97)');x.fillStyle=g;x.fillRect(0,0,W,H);
-x.fillStyle='rgba(255,255,255,.55)';for(let i=0;i<260;i++){x.beginPath();x.arc(Math.random()*W,Math.random()*H,(1+Math.random()*3)*dpr,0,6.3);x.fill()}
-x.globalCompositeOperation='destination-out';x.lineCap=x.lineJoin='round';x.lineWidth=70*dpr;
-let last=null,used=0;
-const seg=(a,b)=>{x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(b[0],b[1]);x.stroke()};
-const path=[[.12,.12],[.9,.1],[.1,.4],[.92,.42],[.1,.7],[.7,.74]].map(p=>[p[0]*W,p[1]*H]);let k=0,t=0,t0=null;
-function sweep(ts){if(used)return;t0=t0||ts+700;if(ts<t0)return requestAnimationFrame(sweep);t=(ts-t0)/520;if(t>=1){t=0;t0=ts;k++}
-if(k>=path.length-1)return;const a=path[k],b=path[k+1],q=[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t],pq=[a[0]+(b[0]-a[0])*Math.max(0,t-.12),a[1]+(b[1]-a[1])*Math.max(0,t-.12)];seg(pq,q);requestAnimationFrame(sweep)}
-requestAnimationFrame(sweep);
-const pt=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height]};
-c.addEventListener('pointermove',e=>{used=1;$('#hint').style.opacity=0;const p=pt(e);seg(last||p,p);last=p});
-c.addEventListener('pointerleave',()=>last=null);
-setTimeout(()=>{$('#hint').style.opacity=.0},9000);
-}else $('#hint').remove();
 function setCat(c){cat=c;q='';$('#sq').value='';[...$('#chips').children].forEach(x=>x.setAttribute('aria-pressed',x.textContent===c));draw()}
 document.addEventListener('click',e=>{const a=e.target.closest('[data-cat]');if(a)setCat(a.dataset.cat)});
 $('#sb').onclick=()=>{const s=$('#sq');s.classList.toggle('on');if(s.classList.contains('on'))s.focus()};
 $('#sq').oninput=e=>{q=e.target.value.toLowerCase().trim();cat='All';[...$('#chips').children].forEach(x=>x.setAttribute('aria-pressed',x.textContent==='All'));draw();$('#shop').scrollIntoView({behavior:'smooth'})};
 new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){$('#ab').classList.add('on');o.disconnect()}},{threshold:.3}).observe($('#ab'));
+
+// route: self-playing while in view
+{const S=[...document.querySelectorAll('.stop')],rt=$('#routeEl');let T,run=false;
+const reset=()=>{S.forEach(s=>s.classList.remove('on','hit'));rt.style.setProperty('--p',0)};
+function cyc(i){if(!run)return;S.forEach(s=>s.classList.remove('hit'));
+if(i>3){T=setTimeout(()=>{reset();T=setTimeout(()=>cyc(0),700)},2800);return}
+rt.style.setProperty('--p',i/3);
+T=setTimeout(()=>{S[i].classList.add('on','hit');T=setTimeout(()=>cyc(i+1),1300)},i?1050:400)}
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){S.forEach(s=>s.classList.add('on'));rt.style.setProperty('--p',1)}
+else new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&!run){run=true;reset();cyc(0)}else if(!v&&run){run=false;clearTimeout(T)}},{threshold:.35}).observe($('#route'))}
+// reviews
+const RV=[['Our boutique hotel switched to Jones Supplies last autumn. Our guests constantly praise the fresh scent in every room.','Marcus Thorne','Hotelier, Edinburgh'],['The bathroom spray cut through limescale in one go, and the whole flat smells like a spring morning.','Eleanor R.','Westminster'],['Ordered Monday, on the doorstep Wednesday. Properly packed, nothing leaked.','Sam T.','Shoreditch'],['The fabric conditioners are my guilty pleasure.','Priya K.','Leeds']];
+const sl=$('#slides'),dt=$('#dots');let ri=0,rtm;
+sl.innerHTML=RV.map((r,i)=>`<figure class="sl${i?'':' on'}"><blockquote>“${r[0]}”</blockquote><figcaption><b>${r[1]}</b><span>${r[2]}</span></figcaption></figure>`).join('');
+dt.innerHTML=RV.map((_,i)=>`<i data-i="${i}" class="${i?'':'on'}"></i>`).join('');
+function go(n){ri=(n+RV.length)%RV.length;[...sl.children].forEach((s,i)=>s.classList.toggle('on',i===ri));[...dt.children].forEach((s,i)=>s.classList.toggle('on',i===ri))}
+function auto(){clearInterval(rtm);rtm=setInterval(()=>go(ri+1),6500)}auto();
+$('#pv').onclick=()=>{go(ri-1);auto()};$('#nx').onclick=()=>{go(ri+1);auto()};dt.onclick=e=>{if(e.target.dataset.i){go(+e.target.dataset.i);auto()}};
+// contact
+{const p=$('#cp2'),L=p.getTotalLength?p.getTotalLength():0;document.querySelectorAll('.node').forEach((n,i)=>{const pt=p.getPointAtLength(L*[.27,.54,.8][i]);n.style.left=pt.x/10+'%';n.style.top=pt.y/3+'%'});
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){$('#lc').classList.add('in');o.disconnect()}},{threshold:.25}).observe($('#lc'));
+const cd=$('#cd'),cf=cd.querySelector('form'),orig=cf.innerHTML;
+const op=t=>{cf.innerHTML=orig;if(t)cf.querySelector('select').value=t;cd.showModal()};
+$('#orb').onclick=()=>op();document.querySelectorAll('.node').forEach(n=>n.onclick=()=>op(n.dataset.t));
+cd.onclick=e=>{if(e.target===cd||e.target.closest('.cx'))cd.close()}}
 </script>
 </body>
 </html>
